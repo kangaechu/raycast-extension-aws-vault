@@ -135,15 +135,15 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^2.9.0",
+    "@raycast/api": "^2.12.1",
     "@raycast/utils": "^2.3.3"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^2.2.0",
     "@types/node": "^22.19.17",
     "@types/react": "^19.0.10",
-    "eslint": "^10.13.0",
-    "prettier": "^3.9.10",
+    "eslint": "^10.15.0",
+    "prettier": "^3.10.1",
     "react-devtools": "^6.1.1",
     "typescript": "^5.9.3"
   },
